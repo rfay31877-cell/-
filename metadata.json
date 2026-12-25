@@ -1,0 +1,6 @@
+{
+  "name": "شادو: حديقة الظل",
+  "description": "لعبة أكشن أنيمي ثلاثية الأبعاد مطابقة للشريعة الإسلامية في مدينة ليلية سينمائية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

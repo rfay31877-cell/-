@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">شادو: حديقة الظل</string>
+    <string name="back_press_exit_hint">اضغط رجوع مرة أخرى للخروج</string>
+    <string name="game_loading_text">جارٍ تحميل مدينة الظل...</string>
+</resources>
